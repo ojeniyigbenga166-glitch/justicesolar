@@ -298,6 +298,17 @@ async function init() {
 
   // Update page title & meta for SEO
   document.title = `${product.name} | Buy Online | Justice Georgenes Solar Consults`;
+  const seoUrl = 'https://justicegeorgenes.com/shop/product?slug=' + encodeURIComponent(product.slug || '');
+  const seoImage = product.image ? new URL(product.image, 'https://justicegeorgenes.com').href : 'https://justicegeorgenes.com/logo.png';
+  const setMeta = (selector, value) => { const el = document.querySelector(selector); if (el && value) el.setAttribute('content', value); };
+  const canonicalEl = document.querySelector('link[rel="canonical"]'); if (canonicalEl) canonicalEl.setAttribute('href', seoUrl);
+  setMeta('meta[property="og:url"]', seoUrl); setMeta('meta[name="twitter:url"]', seoUrl);
+  setMeta('meta[property="og:title"]', document.title); setMeta('meta[name="twitter:title"]', document.title);
+  setMeta('meta[name="description"]', product.shortDescription || product.description);
+  setMeta('meta[property="og:description"]', product.shortDescription || product.description);
+  setMeta('meta[name="twitter:description"]', product.shortDescription || product.description);
+  setMeta('meta[property="og:image"]', seoImage); setMeta('meta[name="twitter:image"]', seoImage);
+  
   const metaDesc = document.querySelector('meta[name="description"]');
   if (metaDesc) {
     metaDesc.content = product.shortDescription || `Buy ${product.name} authentic solar hardware with warranty at Justice Georgenes. Delivery across Nigeria.`;
@@ -313,7 +324,7 @@ async function init() {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: product.name,
-    image: product.image?.startsWith('http') ? product.image : `https://justicesolar.vercel.app${product.image}`,
+    image: product.image?.startsWith('http') ? product.image : `https://justicegeorgenes.com${product.image}`,
     description: product.shortDescription || product.name,
     brand: {
       '@type': 'Brand',
