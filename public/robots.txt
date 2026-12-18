@@ -1,5 +1,5 @@
 # Robots.txt for Justice Georgenes Solar Consults
-# https://justicesolar.vercel.app
+# https://justicegeorgenes.com
 
 User-agent: *
 Allow: /
@@ -15,6 +15,7 @@ Disallow: /shop/checkout
 Disallow: /shop/checkout.html
 Disallow: /shop/order-success
 Disallow: /shop/order-success.html
+Disallow: /api/
 
 # Sitemap location
-Sitemap: https://justicesolar.vercel.app/sitemap.xml
+Sitemap: https://justicegeorgenes.com/sitemap.xml
