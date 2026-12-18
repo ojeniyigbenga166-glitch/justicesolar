@@ -6,32 +6,32 @@
 
   <!-- Home Page -->
   <url>
-    <loc>https://justicesolar.vercel.app/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <loc>https://justicegeorgenes.com/</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <!-- Services & Solutions -->
   <url>
-    <loc>https://justicesolar.vercel.app/services</loc>
-    <lastmod>2026-11-03</lastmod>
+    <loc>https://justicegeorgenes.com/services</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <!-- Projects Portfolio -->
   <url>
-    <loc>https://justicesolar.vercel.app/projects</loc>
-    <lastmod>2026-11-03</lastmod>
+    <loc>https://justicegeorgenes.com/projects</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Solar Shop / Products -->
   <url>
-    <loc>https://justicesolar.vercel.app/shop</loc>
-    <lastmod>2026-11-03</lastmod>
+    <loc>https://justicegeorgenes.com/shop</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
